@@ -1,0 +1,9 @@
+I actually started writing this a few days ago. I could check commits for an exact date but I don't want to.
+
+I was sat playing Fallout: New Vegas and cleaning out the casinos on the Strip with a 10 LCK build (canon+meta) and noticed how my LCK seemed to be affecting the hands and cards I was being dealt in blackjack. With 10 LCK I was getting guaranteed hands and could guarantee I would get certain cards with certain hands when hitting. I wondered how this was coded on the backend.
+
+For a while I had wanted to do some off-the-cuff, unprompted coding -- as opposed to coding in response to a prompt as part of an assignment or tutorial. Sitting there playing New Vegas, the idea of coding my own version of a card game like blackjack seemed like a fun and accessible project for someone with my experience.
+
+I started by figuring out how to represent and put together a typical deck of playing cards. I could easily manually fill out a 52-item array of strings with the card names but that seemed tedious and not fun. Spending several times as long to write function(s) that would do it for me? VERY fun. It was at this point that I also decided that I'd have a Deck class, and perhaps a class representing each object in the game (the deck, the dealer, the players, the dealer's hand, the players' hands, etc.) and try to more literally replicate what was physically happening in a game of cards programmatically.
+
+I've finished the first iteration of my Deck class. Next up is to build a shuffle() function that simulates how a dealer at a table would shuffle a deck of cards. This might belong to the Deck class but if I end up creating a Dealer class it might belong to that (since the dealer is the only one who should be shuffling the deck).
